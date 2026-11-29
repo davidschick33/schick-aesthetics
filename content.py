@@ -13,7 +13,7 @@ SITE = {
     "owner": "Dr. Karina Schick",
     "practice": "Medical Aesthetics",
     "claim": "Gesundheit · Ästhetik · Präzision",
-    "profession": "Heilpraktikerin & Zahnärztin",
+    "profession": "Zahnärztin & Heilpraktikerin",
     "email": "praxis@schick-aesthetics.com",
     # Telefonnummer eintragen, sobald vorhanden (z. B. "+49 2663 123456").
     # Solange leer, werden Anruf-Buttons automatisch ausgeblendet.

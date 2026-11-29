@@ -267,7 +267,7 @@ NAV = [
 
 
 def portrait_caption():
-    notes = [("award", "Heilpraktikerin"), ("lotus", "Ästhetik mit Herz"), ("tooth", "25 Jahre Erfahrung als Zahnärztin"), ("heart", "Mutter von 4 Kindern")]
+    notes = [("tooth", "Zahnärztin seit 25 Jahren"), ("award", "Heilpraktikerin"), ("heart", "Mutter von 4 Kindern"), ("lotus", "Ästhetik mit Herz")]
     lis = "".join(f"<li>{ICONS[i]}<span>{t}</span></li>" for i, t in notes)
     return f'''<div class="portrait-caption">
           <p class="portrait-hello"><small>Hallo, ich bin</small><span>Karina</span></p>
@@ -585,8 +585,8 @@ def faq_items():
 def page_home():
     page = {
         "path": "",
-        "title": "Heilpraktikerin Westerburg: Ästhetik & Naturheilkunde",
-        "description": "Heilpraktikerin Dr. Karina Schick in Westerburg: Hyaluron, Skinbooster, Microneedling, Infusionen & Naturheilkunde – keine Zahnbehandlung. Termin buchen.",
+        "title": "Ästhetische Medizin & Naturheilkunde Westerburg | Dr. Schick",
+        "description": "Dr. Karina Schick, Zahnärztin & Heilpraktikerin in Westerburg: Hyaluron, Skinbooster, Microneedling, Infusionen & Naturheilkunde. Jetzt Termin buchen.",
     }
     p = ""
     aest = "".join(service_card(s, p, 4) for s in SERVICES if s["group"] == "aesthetik")
@@ -596,9 +596,9 @@ def page_home():
 <section class="hero">
   <div class="container hero-grid">
     <div>
-      <p class="hero-tag">Heilpraktikerin · Ästhetik &amp; Naturheilkunde</p>
+      <p class="hero-tag">Schönheitsbehandlungen &amp; Naturheilkunde</p>
       <h1>Ästhetische Medizin &amp; Naturheilkunde in Westerburg – <span class="serif-i">natürlich schön</span></h1>
-      <p class="lead">Ich bin Dr. Karina Schick, <strong>Heilpraktikerin für ästhetische Medizin und Naturheilkunde</strong>. In meiner Praxis in Westerburg geht es um Ihre Haut, Ihr Gesicht und Ihr Wohlbefinden – nicht um Zähne. Aus 25 Jahren als Zahnärztin bringe ich einen geschulten Blick für Proportionen und Präzision mit: Ihre natürliche Ausstrahlung sichtbar machen, statt Sie zu verändern.</p>
+      <p class="lead">Ich bin Dr. Karina Schick – seit 25 Jahren Zahnärztin und heute zusätzlich Heilpraktikerin. In der Praxis in Westerburg verbinde ich zahnmedizinische Präzision mit meiner Leidenschaft für Ästhetik: Ihre natürliche Ausstrahlung sichtbar machen, statt Sie zu verändern.</p>
       <div class="btn-row">
         <a class="btn" href="{booking_href(p, "?art=praxis")}">{ICONS["calendar"]} Erstgespräch buchen</a>
         <a class="btn btn-ghost" href="{booking_href(p, "?art=telefon")}">{ICONS["chat"]} Telefonische Beratung</a>
@@ -614,7 +614,7 @@ def page_home():
       <div class="portrait-card">
         <picture>
           <source type="image/webp" srcset="assets/img/dr-karina-schick-400.webp 400w, assets/img/dr-karina-schick.webp 600w" sizes="(max-width: 900px) 80vw, 440px">
-          <img src="assets/img/dr-karina-schick.jpg" width="600" height="850" alt="Porträt von Dr. Karina Schick, Heilpraktikerin in Westerburg" fetchpriority="high">
+          <img src="assets/img/dr-karina-schick.jpg" width="600" height="850" alt="Porträt von Dr. Karina Schick, Zahnärztin und Heilpraktikerin in Westerburg" fetchpriority="high">
         </picture>
         {portrait_caption()}
       </div>
@@ -625,8 +625,8 @@ def page_home():
 <section class="section-sm" aria-label="Auf einen Blick">
   <div class="container">
     <div class="trust glass reveal">
+      <div><strong>25</strong><span>Jahre Erfahrung als Zahnärztin</span></div>
       <div><strong>HP</strong><span>Staatliche Heilpraktikererlaubnis</span></div>
-      <div><strong>25</strong><span>Jahre medizinische Erfahrung</span></div>
       <div><strong>1:1</strong><span>Persönliche Beratung &amp; Behandlung</span></div>
       <div><strong>100 %</strong><span>Ausgewählte Markenprodukte</span></div>
     </div>
@@ -761,7 +761,7 @@ def page_about():
     }
     p = page["path"]
     page["body"] = f"""
-{page_hero(page, "Über mich", "Dr. Karina Schick – Zahnärztin, Heilpraktikerin, Mutter von 4 Kindern", "Seit 25 Jahren bin ich mit Leidenschaft Zahnärztin. Heute verbinde ich diese Erfahrung mit meiner Begeisterung für Ästhetik und Naturheilkunde – in meiner Praxis in Westerburg.")}
+{page_hero(page, "Über mich", "Dr. Karina Schick – Zahnärztin, Heilpraktikerin, Mutter von 4 Kindern", "Seit 25 Jahren bin ich mit Leidenschaft Zahnärztin. Heute verbinde ich diese Erfahrung mit meiner Begeisterung für Ästhetik und Naturheilkunde – in der Praxis in Westerburg.")}
 <section class="section-sm">
   <div class="container split">
     <div class="portrait reveal" style="margin-inline:0">
