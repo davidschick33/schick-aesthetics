@@ -108,6 +108,9 @@ li { margin-bottom: 0.35em; }
   margin-bottom: 1rem;
 }
 .eyebrow::before { content: ""; width: 28px; height: 1px; background: currentColor; }
+/* Kennzeichnung ganz oben auf der Startseite: Heilpraktikerin (keine Zahnarztpraxis) */
+.hero-tag { display: inline-block; margin: 0 0 1.1rem; padding: 0.5em 1.1em; border: 1px solid var(--bronze-light); border-radius: 999px; background: rgba(255, 255, 255, 0.75); color: var(--bronze-dark); font-size: 0.82rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; }
+@media (max-width: 600px) { .hero-tag { font-size: 0.66rem; letter-spacing: 0.06em; padding: 0.5em 0.9em; } }
 .lead { font-size: clamp(1.1rem, 1.6vw, 1.28rem); color: var(--ink-soft); max-width: 62ch; }
 .muted { color: var(--ink-soft); }
 .small { font-size: 0.9rem; }
