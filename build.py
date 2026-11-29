@@ -596,9 +596,9 @@ def page_home():
 <section class="hero">
   <div class="container hero-grid">
     <div>
-      <p class="hero-tag">Schönheitsbehandlungen &amp; Naturheilkunde</p>
+      <p class="eyebrow">{SITE["profession"]} · {SITE["city"]}</p>
       <h1>Ästhetische Medizin &amp; Naturheilkunde in Westerburg – <span class="serif-i">natürlich schön</span></h1>
-      <p class="lead">Ich bin Dr. Karina Schick – seit 25 Jahren Zahnärztin und heute zusätzlich Heilpraktikerin. In der Praxis in Westerburg verbinde ich zahnmedizinische Präzision mit meiner Leidenschaft für Ästhetik: Ihre natürliche Ausstrahlung sichtbar machen, statt Sie zu verändern.</p>
+      <p class="lead">Ich bin Dr. Karina Schick – seit 25 Jahren Zahnärztin und heute zusätzlich Heilpraktikerin. In der Praxis in Westerburg biete ich <strong>Schönheitsbehandlungen</strong> und Naturheilkunde an und verbinde dabei zahnmedizinische Präzision mit meiner Leidenschaft für Ästhetik: Ihre natürliche Ausstrahlung sichtbar machen, statt Sie zu verändern.</p>
       <div class="btn-row">
         <a class="btn" href="{booking_href(p, "?art=praxis")}">{ICONS["calendar"]} Erstgespräch buchen</a>
         <a class="btn btn-ghost" href="{booking_href(p, "?art=telefon")}">{ICONS["chat"]} Telefonische Beratung</a>
